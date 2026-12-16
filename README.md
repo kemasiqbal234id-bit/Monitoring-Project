@@ -15,7 +15,8 @@
 **coffee shop HIHUUU** adalah aplikasi kasir dan pencatatan transaksi kedai kopi berbasis terminal interaktif yang digunakan oleh kasir/barista untuk melayani tamu/meja, meracik item minuman dan makanan beserta opsinya, mencetak *bill* resmi lengkap dengan ucapan terima kasih, mengunci status transaksi, serta merekap omzet secara persisten ke basis data SQLite.
 
 ### Ilustrasi Alur Aplikasi & Manfaat
-![Alur Aplikasi coffee shop HIHUUU](docs/Cuplikan%20layar%202026-12-17%20013225.png)
+![Alur Aplikasi coffee shop HIHUUU](docs/alur_transaksi_kasir.png)
+![Arsitektur Layered & Alur Data](docs/arsitektur_layered.png)
 
 ### Arsitektur Berlapis (*Layered Architecture*) & Peta Keputusan (*Decision Map*)
 - **Presentation Layer (`ui/tui.py`, `main.py`)**: Mengelola *loop* menu utama di terminal, animasi *spinner* proses, sapaan barista/kasir, pencetakan *bill* resmi beserta ucapan terima kasih, konversi input aman, serta penangkapan *exception* agar aplikasi tetap berjalan.
@@ -90,7 +91,7 @@ Basis data `kedai_kopi.db` menyimpan data secara persisten melalui tiga tabel be
 8. **`[0]` Tutup Shift & Keluar**: Menutup sesi kasir dengan salam penutup hangat.
 
 ### Tangkapan Layar Tambahan
-![Tangkapan Layar Aplikasi](docs/Cuplikan%20layar%202026-12-17%20013256.png)
+![Manfaat & Fitur Utama](docs/manfaat_fitur_utama.png)
 
 ---
 
